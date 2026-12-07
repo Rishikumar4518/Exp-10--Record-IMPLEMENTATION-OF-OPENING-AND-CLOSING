@@ -83,16 +83,16 @@ closed_image = cv2.morphologyEx(image, cv2.MORPH_CLOSE, kernel)
 ```
 ## Output
 ## Input Image
-<img width="457" height="467" alt="image" src="https://github.com/user-attachments/assets/272d046a-9459-46bc-b15e-1e644157e67e" />
+<img width="481" height="522" alt="image" src="https://github.com/user-attachments/assets/0c7f97fb-92cc-40ea-bd1f-6f2bcc01b275" />
 
 
 ## Opening Operation
-<img width="463" height="465" alt="image" src="https://github.com/user-attachments/assets/cdd9cc89-98ee-44f1-b624-a091635c0f2e" />
+<img width="465" height="501" alt="image" src="https://github.com/user-attachments/assets/b117c514-f25c-4b57-9e36-8509a4871ac5" />
 
 
 ## Closing Operation
-<img width="467" height="462" alt="image" src="https://github.com/user-attachments/assets/cb6eb50f-b044-486d-b404-8af956b9c5c9" />
 
+<img width="465" height="497" alt="image" src="https://github.com/user-attachments/assets/5ccefb43-cda3-40bd-8b6c-e53981d01b56" />
 
 ## Result
 Thus, the morphological operations Opening and Closing are successfully implemented using OpenCV.
